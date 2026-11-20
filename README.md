@@ -4,17 +4,19 @@
 
 Математическое лото от первого лица: круглый стол на четверых, деревянные бочонки, бархатный мешок и гонка до полного билета. Играйте с друзьями по локальной сети или тренируйтесь с тремя компьютерными соперниками.
 
-**[⬇ Скачать игру для Windows](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Windows-x64.zip)** · [Все версии](https://github.com/BurimBasic/Lotto/releases) · [Исходный проект](https://github.com/BurimBasic/Lotto/archive/refs/heads/main.zip)
+**[⬇ Скачать установщик для Windows](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Setup-x64.exe)** · [ZIP без установки](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Windows-x64.zip) · [Все версии](https://github.com/BurimBasic/Lotto/releases) · [Исходный проект](https://github.com/BurimBasic/Lotto/archive/refs/heads/main.zip)
 
 ![Главное меню LOTTO — Лото в уме](docs/screenshots/main-menu.png)
 
 ## Скачать и запустить
 
-1. Скачайте **[LOTTO-Windows-x64.zip](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Windows-x64.zip)**.
-2. Полностью распакуйте архив в отдельную папку.
-3. Запустите **`VelvetLoto.exe`** из распакованной папки.
+1. Скачайте **[LOTTO-Setup-x64.exe](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Setup-x64.exe)** — около **24 МБ**.
+2. Запустите установщик и следуйте подсказкам на русском языке.
+3. Откройте **LOTTO** через ярлык в меню «Пуск» или на рабочем столе.
 
-**Unity устанавливать не нужно.** Папка `VelvetLoto_Data`, библиотеки и остальные файлы должны оставаться рядом с игрой. Не запускайте `.exe` прямо из архива.
+**Unity устанавливать не нужно.** Установщик полностью автономный, не требует прав администратора и устанавливает игру для текущего пользователя. Ярлык на рабочем столе можно отключить. Удаление доступно через список установленных приложений Windows.
+
+Предпочитаете запуск без установки? Скачайте **[ZIP-версию](https://github.com/BurimBasic/Lotto/releases/latest/download/LOTTO-Windows-x64.zip)**, полностью распакуйте её и откройте `VelvetLoto.exe`. Папка `VelvetLoto_Data`, библиотеки и остальные файлы должны оставаться рядом с игрой. Не запускайте `.exe` прямо из архива.
 
 Готовая сборка рассчитана на **Windows x64**. Интерфейс и правила — на русском языке.
 

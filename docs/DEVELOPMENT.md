@@ -53,6 +53,26 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Tools\Package-Windows.ps1
 .\Tools\Package-Windows.ps1 -BuildDirectory 'D:\Builds\LOTTO'
 ```
 
+## Создать Setup.exe
+
+Установите [NSIS 3.13](https://nsis.sourceforge.io/Download) или распакуйте официальный ZIP-комплект компилятора. После Windows-сборки выполните:
+
+```powershell
+.\Tools\Build-Installer.ps1 -CompilerPath 'C:\Tools\nsis-3.13\Bin\makensis.exe'
+```
+
+Для готовой игры из другой папки:
+
+```powershell
+.\Tools\Build-Installer.ps1 `
+  -BuildDirectory 'D:\Builds\LOTTO' `
+  -CompilerPath 'C:\Tools\nsis-3.13\Bin\makensis.exe'
+```
+
+Результат: `dist/LOTTO-Setup-x64.exe` и `dist/LOTTO-Setup-x64.exe.sha256`. Установщик содержит все файлы игры, русский мастер установки, ярлыки и удаление через настройки Windows. Права администратора и загрузка компонентов из интернета не требуются.
+
+Сценарий NSIS находится в `Installer/LOTTO.nsi`. При сборке автоматически создаётся список файлов для удаления. Удаляются только файлы, включённые в установщик; посторонние файлы в выбранной папке и игровые настройки пользователя сохраняются.
+
 ## Устройство проекта
 
 | Путь | Содержимое |
@@ -65,6 +85,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Tools\Package-Windows.ps1
 | `Assets/Scripts/SalonAudio.cs` | Короткий карандашный штрих и остальное звуковое сопровождение |
 | `Assets/Resources/Expressions.json` | 450 выражений: 90 чисел × 5 ступеней |
 | `Assets/Editor/ProjectBuilder.cs` | Проверки, подготовка сцены и Windows-сборка |
+| `Installer/LOTTO.nsi` | Русский автономный установщик и удаление |
+| `Tools/Build-Installer.ps1` | Компиляция Setup.exe и контрольной суммы |
 | `ArtSource` | `.blend` и сценарий генерации моделей и текстур |
 | `docs/screenshots` | Настоящие скриншоты игры |
 
